@@ -233,7 +233,7 @@ Repository: https://github.com/Geophysicser/GM-Bayesian
 
 ## Acknowledgments
 
-This software was developed for geophysical gravity modeling and Bayesian inversion research.
+This software was developed for geophysical gravity modeling and Bayesian inversion research. We would like to thank the researchers at the State Key Laboratory of Earth System Numerical Modeling and Application and WSGRI Engineering & Surveying Incorporation Limited for their valuable support and contributions.
 
 ## Contact
 
