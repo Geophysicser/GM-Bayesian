@@ -229,7 +229,7 @@ If you use GM-Bayesian in your research, please cite this repository:
 
 Repository: https://github.com/Geophysicser/GM-Bayesian
 
-A formal citation with version information or a DOI can be added when a versioned software release is available.
+**An shuhao,  Zhang huai,  Guo Yicun,  Wang Yubo,  Li haifeng,  Peng yangdong. Hamiltonian Monte Carlo gravity inversion based on Gaussian mixture model. Chinese Journal of Geophysics (in Chinese), doi: 10.6038/cjg2026U0220**
 
 ## Acknowledgments
 
